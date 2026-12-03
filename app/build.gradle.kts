@@ -51,7 +51,7 @@ android {
 
     defaultConfig {
         testApplicationId = "org.tasks.test"
-        applicationId = libs.versions.applicationId.get()
+        applicationId = "org.tasks.gtubolcev"
         versionCode = appVersionCode
         versionName = appVersionName
         targetSdk = libs.versions.android.targetSdk.get().toInt()
